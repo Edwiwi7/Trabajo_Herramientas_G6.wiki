@@ -7,3 +7,5 @@ Mediante procesos de limpieza y depuración de los datos, se consolidaron ambos 
 
 El objetivo principal del proyecto fue analizar y visualizar los datos de las inspecciones sanitarias, proporcionando información que puede ser utilizada para mejorar la calidad y seguridad alimentaria en los establecimientos de San Francisco. Este trabajo demuestra cómo la integración de diferentes fuentes de datos y el uso de herramientas de análisis avanzadas pueden ofrecer una visión más completa y útil para la toma de decisiones.
 
+## 
+hajkfhasjkhfjksd
